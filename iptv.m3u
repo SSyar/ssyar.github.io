@@ -367,10 +367,10 @@ https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playl
 https://jmp2.uk/plu-640a64bd73e013000893d4e0.m3u8
 
 #EXTINF:-1 tvg-logo="https://1000logos.net/wp-content/uploads/2019/06/National-Geographic-Logo.jpg" group-title="Information",National Geographic
-http://myco.ssyar.workers.dev/69bbe6ec4fa9f4565cbe1e11.m3u8
+https://playlist.ssyar.workers.dev/328.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/HoeaQJC.png" group-title="Information",NAT GEO Wild
-http://myco.ssyar.workers.dev/69bbe377aa485c207cdb6b99.m3u8 
+https://playlist.ssyar.workers.dev/745.m3u8 
 
 #EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99991765/250x250.webp?type=color_onWhite" group-title="Information",Xplore
 https://live-manifest.production-public.tubi.io/live/f9eae274-e379-4d83-8a2b-bbb4c8f015aa/playlist.m3u8
